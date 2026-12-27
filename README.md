@@ -24,7 +24,7 @@ Conecto **operação financeira e tecnologia**: desenvolvo aplicações web, int
 ---
 
 #### Projetos em Destaque
-- **AuditSystem (AS) — Conciliação de Adquirentes & Auditoria de Taxas**: Plataforma multi-CNPJ que integra dados da Rede e extrato Itaú com conciliação D+N em janela deslizante, separação de gravame (Tribanco), auditoria de MDR contratado vs. cobrado, previsão de recebíveis e DRE (`JavaScript`, `Python`, `Supabase/PostgreSQL`).
+- **[AuditSystem (AS) — Conciliação de Adquirentes & Auditoria de Taxas](https://github.com/Luizitto10/AuditSystem-AS)**: Plataforma multi-CNPJ que integra dados da Rede e extrato Itaú com conciliação D+N em janela deslizante, separação de gravame (Tribanco), auditoria de MDR contratado vs. cobrado, previsão de recebíveis e DRE (`JavaScript`, `Python`, `Supabase/PostgreSQL`).
 - **[Projeto Auditoria](https://github.com/Luizitto10/upaudit-sistema)**: Sistema web em Python/Flask para auditoria e automação de processos financeiros e envio de relatórios.
 - **Sistema de Gestão de Pendências**: Aplicação web para controle de demandas e fluxos operacionais com banco de dados e recursos de IA.
 - **Sistema Oráculo**: Automação corporativa com agentes de IA e integração de ferramentas (`Streamlit`, `Supabase`, `ClickUp`).
